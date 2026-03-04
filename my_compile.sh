@@ -6,6 +6,7 @@ CC=gcc
 for file in *.c; do
     if [ -f "$file" ]; then
         output="${file%.c}.exe"
+        # shellcheck disable=SC2086
         $CC $CFLAGS -o "$output" "$file"
         echo "Compiled $file to $output"
     fi
