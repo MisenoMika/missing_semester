@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 # This script is used to run the semester 1 code
 if [ ! -d "/tmp/missing" ]; then
     mkdir -p /tmp/missing
